@@ -41,3 +41,15 @@ The same shape works for repo workflows: latest run's headline results, regime/s
 > Build me a personal-area dashboard Space: my six personal domains (health, finance, home, family, admin, notes), an Upcoming summary of overdue and due-within-7-days items, add/edit/complete/delete for items with title, domain, optional due date and note, starting empty with no invented data, and a home-screen widget view of the upcoming count.
 
 Then test it like any other workflow: add a real item, complete it, check the widget, and only then rely on it. If the shape is wrong, say what to change — Spaces are cheap to revise, and saved versions mean an earlier version can be restored.
+
+## Skill launcher: replacing slash autocomplete
+
+IDEs and terminal agents often autocomplete repo-local skills when you type `/`. Muse chat has no equivalent for a repository's skill library — and with a hundred-plus skills, remembering exact names is real friction. The workaround that works well: a **launcher Space** per repo, combined with that repo's results dashboard.
+
+- **Catalog generated, not hand-written.** Muse reads each skill's front matter (`name`, `description`) from the canonical skills folder, deduplicates wrapper/worker pairs, and seeds the Space. In my case 173 entries became 110 skills. New skills appear when Muse refreshes the catalog; nothing is invented.
+- **Search is the autocomplete.** A prominent search box filtering name + description, skills grouped (workflows, scanners, ticker tools, predictors, other), favourites pinned (the most-used workflow first), recent/use counts.
+- **Tap → parameters → run request.** Only the parameters that skill needs (ticker, scope, push yes/no). The Space stores a structured request (pending/acknowledged/done/cancelled) and shows a copy-ready chat prompt as a fallback.
+- **Muse polls, you approve.** A scheduled check (mine: every 15 minutes, silent when the queue is empty) spots pending requests and asks in chat before starting. Approval gates for commit/push are unchanged — the launcher queues intent, it does not grant permission.
+- **Results home in the same Space.** Latest run per result kind, headline status, top results, risk summary — parsed from the repo after each run, repo remaining the source of truth. Plan the kinds first if a repo produces many different result types; do not force them into one table.
+
+Honest limits: it is one tap further away than `/` in the input box, and polling means a request can wait up to one interval before Muse asks. In exchange you get descriptions, grouping, favourites and history that a slash menu never shows — and it works from your phone.

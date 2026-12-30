@@ -43,3 +43,7 @@ Prompts I used (or close paraphrases) to set this up. Adapt names, languages and
 ## Dashboard Space
 
 > Build me a personal-area dashboard Space: my six personal domains (health, finance, home, family, admin, notes), an Upcoming summary of overdue and due-within-7-days items, add/edit/complete/delete for items with title, domain, optional due date and note, starting empty with no invented data, and a home-screen widget view of the upcoming count.
+
+## Skill launcher Space
+
+> Build me a launcher + results Space for this repo: a searchable catalog of its skills generated from their front matter (deduplicated, grouped, favourites pinned, most-used workflow first), a run panel per skill that queues a structured run request, and a results home showing the latest run per result kind from the repo. Poll the request queue every 15 minutes and ask me in chat before starting anything.
