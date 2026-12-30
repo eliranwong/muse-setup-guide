@@ -1,0 +1,43 @@
+# Spaces and dashboards: where the work lives
+
+Chat is where you instruct Muse. It is a poor place to *keep* things: transcripts scroll away, and nobody wants to search a conversation for a renewal date. Muse's answer is **Spaces** — web pages or apps Muse builds for you inside Muse, living in your Library and sidebar, opening on phone and web, persisting between conversations.
+
+## What a Space is
+
+- **Static Space:** a page whose content is fixed when built — a report, a guide, a one-off dashboard snapshot. Displays data; saves nothing a visitor enters.
+- **Fullstack Space:** a real little app with its own stored data and actions. You can add, edit and complete records in it directly, and Muse can read and update the same data. Choose this for anything ongoing: trackers, lists, dashboards.
+- A Space can also have a **home-screen widget** view when its value reads at a glance (a count, a status, a short list), and scheduled refreshes when its content goes stale.
+- Spaces can be **shared** with people you are connected to in Muse, with view/use/edit levels; a shared Space can be kept current by both people's Muses. That is the shareable-page route that needs no server, tunnel or domain of your own.
+
+## A dashboard is a Space with a job
+
+"Dashboard" is not a separate feature. It is what a Space becomes when it visualises the current state of something and stays current. Two patterns from my setup:
+
+### Personal-area dashboard
+
+Built on top of the [personal area](07-personal-area.md):
+
+- An **Upcoming** summary at the top: overdue items and anything due in the next seven days, sorted by due date. The same count appears on the home-screen widget.
+- The six domains (health, finance, home, family, admin, notes) as sections, each with open/done counts.
+- Items carry title, domain, optional due date and note, and status; add/edit/complete/reopen/delete in the Space, or just tell Muse in chat ("car insurance renews 15 March") and Muse files it in the right domain.
+- It starts **empty**. Muse should never seed a personal dashboard with invented appointments, amounts or names — test data belongs in testing, clearly marked, and must be gone before handover.
+- A standing reminder in the UI: no account numbers, government IDs or passwords. The dashboard records *that* something renews and when, never the credentials around it.
+
+### Scan/results dashboard (pattern)
+
+The same shape works for repo workflows: latest run's headline results, regime/status, history across runs, links to full reports. Muse reads the repo (the source of truth stays there) and the Space is only a view. If the view and the repo ever disagree, the repo wins and the Space gets refreshed.
+
+## Rules that keep Spaces useful
+
+- **One source of truth, named.** If a Space and a folder/repo both hold the same information, decide which is canonical and say so. Two silently diverging copies are worse than one imperfect one. In my setup the personal folders are the record and the dashboard is the working view Muse keeps in sync; the repo is canonical for scan results.
+- **Empty is honest.** A new dashboard with no data should look inviting, not fake. Invented sample data in a personal tool destroys trust in every real number next to it.
+- **Glanceable first.** The top of the dashboard answers "what needs me?" in five seconds: overdue, due soon, changed since last look. Detail lives below or one tap deeper.
+- **Capture stays effortless.** Adding an item must be possible both in the Space and by telling Muse in chat or voice. If capture requires opening a form, items will not get captured.
+- **Refresh on a schedule only where content goes stale.** A personal dashboard changes when you or Muse change it; a market/results dashboard may want a daily refresh. Unnecessary refreshes are noise and cost.
+- **Share deliberately.** A Space shared with a connection exposes whatever is in it. Personal dashboards stay unshared; shared Spaces get their own, purpose-built content.
+
+## How to ask for one
+
+> Build me a personal-area dashboard Space: my six personal domains (health, finance, home, family, admin, notes), an Upcoming summary of overdue and due-within-7-days items, add/edit/complete/delete for items with title, domain, optional due date and note, starting empty with no invented data, and a home-screen widget view of the upcoming count.
+
+Then test it like any other workflow: add a real item, complete it, check the widget, and only then rely on it. If the shape is wrong, say what to change — Spaces are cheap to revise, and saved versions mean an earlier version can be restored.

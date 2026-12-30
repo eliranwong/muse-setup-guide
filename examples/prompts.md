@@ -39,3 +39,7 @@ Prompts I used (or close paraphrases) to set this up. Adapt names, languages and
 ## Personal area
 
 > Set up a personal area for my personal things management, separate from repo work and deliberately not a git repo: a `workspace/personal/` folder with domain subfolders (health, finance, home, family, admin, notes) and a README with the rules — personal detail there, pointers only in global memory, never blended with repo work, no sensitive identifiers stored. Record it as a standing convention.
+
+## Dashboard Space
+
+> Build me a personal-area dashboard Space: my six personal domains (health, finance, home, family, admin, notes), an Upcoming summary of overdue and due-within-7-days items, add/edit/complete/delete for items with title, domain, optional due date and note, starting empty with no invented data, and a home-screen widget view of the upcoming count.

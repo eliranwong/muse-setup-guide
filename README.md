@@ -12,7 +12,8 @@ This is not official documentation. It is one person's working setup, written do
 4. **Real git access, least privilege.** Connect GitHub for API access, and for repos Muse actively works in, add a dedicated deploy key (one per repo, write access only where needed) so Muse can clone, pull, commit and push like other coding agents. See [docs/04-git-access.md](docs/04-git-access.md).
 5. **Preferences are stated once, remembered, and applied.** Language, script, voice, approval rules — tell Muse explicitly and ask it to remember. See [docs/05-language-and-voice.md](docs/05-language-and-voice.md).
 6. **Personal life gets a personal area, not a repo.** Same separation principle, lighter machinery: scoped domain folders in Muse's workspace, pointers only in global memory. A git repo would add privacy surface and capture friction without the benefits it brings to code. See [docs/07-personal-area.md](docs/07-personal-area.md).
-7. **Approval before outward actions.** Muse asks before committing/pushing, messaging people, spending money, or deleting things — unless you explicitly asked in that request. See [docs/06-working-agreements.md](docs/06-working-agreements.md).
+7. **Spaces are where work lives.** Chat instructs; Spaces persist. A dashboard Space over the personal area (or over repo results) answers "what needs me?" at a glance, starting empty and honest. See [docs/08-spaces-and-dashboards.md](docs/08-spaces-and-dashboards.md).
+8. **Approval before outward actions.** Muse asks before committing/pushing, messaging people, spending money, or deleting things — unless you explicitly asked in that request. See [docs/06-working-agreements.md](docs/06-working-agreements.md).
 
 ## How to use this guide
 
@@ -38,6 +39,7 @@ Suggested order:
 5. [Language and voice](docs/05-language-and-voice.md) — bilingual use, script, accent.
 6. [Working agreements](docs/06-working-agreements.md) — approvals, verification, file delivery, long runs.
 7. [Personal area](docs/07-personal-area.md) — why personal management is not a repo, and the scoped-folder setup instead.
+8. [Spaces and dashboards](docs/08-spaces-and-dashboards.md) — static vs. fullstack Spaces, the personal-area dashboard, and the rules that keep them useful.
 
 Templates you can copy live in [templates/](templates/).
 
