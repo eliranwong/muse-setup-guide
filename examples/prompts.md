@@ -35,3 +35,7 @@ Prompts I used (or close paraphrases) to set this up. Adapt names, languages and
 > Continue with steps `<range>`, then stop for review. Do not commit or push yet.
 
 > Continue all the rest of the `<skill-name>` run, complete the post-steps, and push all results. Fetch first, stage only this run's files, verify the push, and report the commit hash with a zip of everything attached.
+
+## Personal area
+
+> Set up a personal area for my personal things management, separate from repo work and deliberately not a git repo: a `workspace/personal/` folder with domain subfolders (health, finance, home, family, admin, notes) and a README with the rules — personal detail there, pointers only in global memory, never blended with repo work, no sensitive identifiers stored. Record it as a standing convention.
