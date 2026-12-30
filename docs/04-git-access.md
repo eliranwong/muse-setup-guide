@@ -79,6 +79,7 @@ Muse can write the files, but it **cannot create the repository itself**: the Gi
 
 ## Commit and push agreements
 
+- **Pull before every run, not just before pushing.** If other agents or devices also work on the repo, `origin/main` moves between your sessions — scheduled runs from another agent can land overnight. Before running any skill or workflow in the clone: check the tree is clean, fetch, fast-forward pull. If the tree is dirty, branches have diverged, or a pull would conflict, Muse stops and reports instead of merging, rebasing, stashing or overwriting others' work. Record this in the repo's adapter skill so it applies to every run, including ones queued from a launcher Space.
 - Muse asks before committing/pushing unless you explicitly asked in that request.
 - Before pushing: fetch first; if origin moved, fast-forward or stop and report conflicts — never overwrite others' work.
 - Stage only the paths belonging to the task; check `git status` for unrelated changes and exclude them.
