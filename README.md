@@ -1,0 +1,37 @@
+# My Muse setup
+
+A practical guide to how I set up [Muse](https://muse.ai), Meta's personal AI agent, so it works the way I like — especially for software repositories. Friends are welcome to follow it, adapt it, or steal the parts that fit.
+
+This is not official documentation. It is one person's working setup, written down after the first days of use, in the hope it saves you some trial and error.
+
+## The ideas in one page
+
+1. **Memory has layers, and layers should not mix.** Muse keeps a global memory about you (preferences, commitments, who matters). Project detail does not belong there. Each project gets its own scoped home, so rules from one kind of work never leak into another.
+2. **The repository is the source of truth.** If a repo already contains instructions, skills, or conventions (for example an `AGENTS.md` and a skills folder), Muse should read them fresh each run — not rely on a remembered or copied version that will drift.
+3. **One adapter skill per repo.** Instead of duplicating a repo's skill set for Muse, create one small "adapter" skill in Muse's workspace that points at the repo, translates tool names, and records the guardrails. See [docs/03-adapter-skills.md](docs/03-adapter-skills.md).
+4. **Real git access, least privilege.** Connect GitHub for API access, and for repos Muse actively works in, add a dedicated deploy key (one per repo, write access only where needed) so Muse can clone, pull, commit and push like other coding agents. See [docs/04-git-access.md](docs/04-git-access.md).
+5. **Preferences are stated once, remembered, and applied.** Language, script, voice, approval rules — tell Muse explicitly and ask it to remember. See [docs/05-language-and-voice.md](docs/05-language-and-voice.md).
+6. **Approval before outward actions.** Muse asks before committing/pushing, messaging people, spending money, or deleting things — unless you explicitly asked in that request. See [docs/06-working-agreements.md](docs/06-working-agreements.md).
+
+## How to use this guide
+
+You do not need to copy files by hand. The fastest route is to show Muse this repository and ask it to set you up the same way, adapting names and preferences to you. [examples/prompts.md](examples/prompts.md) collects copy-paste prompts for each step.
+
+Suggested order:
+
+1. [Memory and preferences](docs/01-memory-and-preferences.md) — what Muse remembers, and where.
+2. [Per-repo separation](docs/02-repo-separation.md) — the folder structure and registry.
+3. [Adapter skills](docs/03-adapter-skills.md) — one small skill per repo, no duplication.
+4. [Git access](docs/04-git-access.md) — GitHub connector vs. deploy-key clone.
+5. [Language and voice](docs/05-language-and-voice.md) — bilingual use, script, accent.
+6. [Working agreements](docs/06-working-agreements.md) — approvals, verification, file delivery, long runs.
+
+Templates you can copy live in [templates/](templates/).
+
+## What this setup assumes
+
+- You use Muse with its own persistent workspace/computer (files survive between conversations).
+- You work on one or more GitHub repositories, possibly alongside other agents (Cursor, Antigravity, Codex, Grok, …) that already have their own instruction/skill folders in those repos.
+- You prefer explicit boundaries: which repo is in scope, what may be pushed, what must stay private.
+
+Adapt freely. If a rule here does not match how you work, change it — the point is that the rules are written down where Muse can read them, not that they match mine.

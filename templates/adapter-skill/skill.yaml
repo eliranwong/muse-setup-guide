@@ -1,0 +1,5 @@
+name: <repo_snake_case>
+title: <Repo Name>
+description: Work in the <owner>/<repo> repository using its own instruction/skill set as the source of truth, with repo-scoped memory and notes.
+category: Work and knowledge
+include_in_prompt: false
