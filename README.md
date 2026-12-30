@@ -17,6 +17,17 @@ This is not official documentation. It is one person's working setup, written do
 
 You do not need to copy files by hand. The fastest route is to show Muse this repository and ask it to set you up the same way, adapting names and preferences to you. [examples/prompts.md](examples/prompts.md) collects copy-paste prompts for each step.
 
+## Quickstart checklist (least friction)
+
+1. **Connect GitHub** and have Muse verify it can see your repos, including private ones. ([step by step](docs/04-git-access.md#step-by-step-connect-and-verify))
+2. **State your preferences once** — repo separation, language/script, voice, approval rules — and ask Muse to remember them. ([docs/01](docs/01-memory-and-preferences.md), [docs/05](docs/05-language-and-voice.md))
+3. **Ask Muse to set up the per-repo structure** and register your first repo with an adapter skill. ([docs/02](docs/02-repo-separation.md), [docs/03](docs/03-adapter-skills.md))
+4. **Add a deploy key** for that repo so Muse can clone/pull/push — two minutes, one tick-box people miss. ([step by step](docs/04-git-access.md#step-by-step-add-a-deploy-key-for-an-existing-repo))
+5. **Pilot before scaling:** run one small step of a workflow, review the attached files, then authorise the rest. ([docs/06](docs/06-working-agreements.md))
+6. **New repo?** Muse cannot create it for you — create the empty repo yourself, Muse pushes the content. ([step by step](docs/04-git-access.md#step-by-step-new-repo-claude-pushes-the-content))
+
+Copy-paste prompts for every step are in [examples/prompts.md](examples/prompts.md).
+
 Suggested order:
 
 1. [Memory and preferences](docs/01-memory-and-preferences.md) — what Muse remembers, and where.

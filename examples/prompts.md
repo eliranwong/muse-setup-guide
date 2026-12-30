@@ -24,6 +24,10 @@ Prompts I used (or close paraphrases) to set this up. Adapt names, languages and
 
 > For you to be able to git clone, pull and push `<owner>/<repo>`, what should I do? Generate a dedicated deploy key for this repo only and walk me through adding it with write access. Then clone it into its `clone/` folder and verify branch, latest commit and clean tree.
 
+## Creating a new repo
+
+> Create a new repository documenting `<topic>` so I can share it. Draft the files first and attach a zip for my review; keep examples generic. I understand you cannot create the repo itself — tell me exactly what to click, and once I have created the empty repo, push the content, verify it, and report the commit hash.
+
 ## Testing a workflow
 
 > Test the `<skill-name>` skill in `<repo>`. Start with a pilot of the first step only, then stop for my review. Attach the report files in chat when you report back — a path on your computer is not enough.
