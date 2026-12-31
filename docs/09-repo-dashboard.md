@@ -18,6 +18,7 @@ Once the per-repo structure exists (folder, adapter skill, clone), each repo can
 - **Progressive means files, not headlines.** Batch commit/push and content sync after each batch, *before* marking a step done. Done means readable.
 - **Local-first reading.** Unpushed, modified, untracked and awaiting-review files must be readable in the dashboard with state badges; GitHub shows only the published subset. Seed the latest outputs at build time.
 - **Watch the transport encoding.** File content may arrive base64-encoded; decode on sync, repair stored rows, and verify by opening a real README — gibberish is a bug, not a rendering choice.
+- **Run panels open where you tapped.** Inline under the row, scrolled into view — a panel opening only at the list top makes deep-list taps look dead. The favourite star must not close the panel.
 - **Reader state must survive remounts.** Tab, open file and tree state persisted; poll until content lands; honest timeout with retry instead of fetching forever.
 - **Pull before every run and before push.** Other agents move remote main; stop and report divergence instead of merging over their work. Muse's commits carry a Muse identity.
 - **Verify with a real run you need**, watching chat and dashboard together: autostart fires, batch files readable mid-run, stall recovery, refresh pull, unpushed file readable, README renders as Markdown. A passing build audit proves none of that.

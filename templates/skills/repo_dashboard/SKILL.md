@@ -41,6 +41,7 @@ The user adds a repo and wants the dashboard, or asks to replicate/fix the patte
   in-Space with state badges; GitHub link secondary. Seed latest outputs at build.
 - File transport may base64-encode content: server must decode canonical
   base64-to-UTF8 on sync and repair legacy rows; verify by opening a real file.
+- Run panel opens inline under the tapped row (or scrolls into view), never only at list top — deep-list taps must not look dead. Star toggles favourite only, panel stays open.
 - Reader state must survive host remount (tab/open file/tree state persisted);
   poll until content lands; 60s honest timeout + retry + GitHub fallback.
 - Pull before every run and before push; stop+report divergence, never merge over
