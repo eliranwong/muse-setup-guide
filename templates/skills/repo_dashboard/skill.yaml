@@ -1,0 +1,3 @@
+name: repo_dashboard
+description: Build a consistent repo-based dashboard Space (launcher, live progressive results, repo tree, local file reader, refresh/pull) for any git repository.
+include_in_prompt: false

@@ -1,6 +1,6 @@
 # Repo dashboard: one pattern for every repository
 
-Once the per-repo structure exists (folder, adapter skill, clone), each repo can get the same dashboard Space, built the same way every time. Ask Muse to save the pattern as a reusable skill for itself first — then adding a repo is applying a checklist, not reinventing a design. The pattern below was generalised from one working repo after several live failures; the failure lessons are the valuable part.
+Once the per-repo structure exists (folder, adapter skill, clone), each repo can get the same dashboard Space, built the same way every time. Ask Muse to save the pattern as a reusable skill for itself first — then adding a repo is applying a checklist, not reinventing a design. A ready-made version is in [templates/skills/repo_dashboard/](../templates/skills/repo_dashboard/SKILL.md): copy it into Muse's custom-skills folder (ask Muse to install it from this repo) and adapt names. The pattern below was generalised from one working repo after several live failures; the failure lessons are the valuable part.
 
 ## Components
 

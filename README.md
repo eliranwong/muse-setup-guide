@@ -45,7 +45,7 @@ Suggested order:
 8. [Spaces and dashboards](docs/08-spaces-and-dashboards.md) — static vs. fullstack Spaces, the personal-area dashboard, and the rules that keep them useful.
 9. [Repo dashboard](docs/09-repo-dashboard.md) — one generalised dashboard pattern for every repository, with the failure lessons baked in.
 
-Templates you can copy live in [templates/](templates/).
+Templates you can copy live in [templates/](templates/), including the ready-made [repo_dashboard skill](templates/skills/repo_dashboard/SKILL.md) Muse uses to build each repo dashboard consistently.
 
 ## What this setup assumes
 
