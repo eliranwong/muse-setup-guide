@@ -46,7 +46,7 @@ The user adds a repo and wants the dashboard, or asks to replicate/fix the patte
 - Pull before every run and before push; stop+report divergence, never merge over
   other agents. Muse commit authorship. Stage only run paths.
 - Push flag in request governs commit/push; push off = stop before commit, ask.
-- Verify with a real run Eliran needs, watching chat + dashboard, not build audit.
+- Verify with a real run the user needs, watching chat + dashboard, not build audit.
   Test: autostart fires, batch files readable mid-run, stall recovery, refresh pull,
   unpushed file readable, README renders as Markdown not base64.
 - Measure usage % before/after big runs if the user asks cost; exact tokens unavailable.
