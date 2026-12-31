@@ -40,6 +40,7 @@ Suggested order:
 6. [Working agreements](docs/06-working-agreements.md) — approvals, verification, file delivery, long runs.
 7. [Personal area](docs/07-personal-area.md) — why personal management is not a repo, and the scoped-folder setup instead.
 8. [Spaces and dashboards](docs/08-spaces-and-dashboards.md) — static vs. fullstack Spaces, the personal-area dashboard, and the rules that keep them useful.
+9. [Repo dashboard](docs/09-repo-dashboard.md) — one generalised dashboard pattern for every repository, with the failure lessons baked in.
 
 Templates you can copy live in [templates/](templates/).
 
