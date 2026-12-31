@@ -2,7 +2,7 @@
 
 A practical guide to how I set up [Muse](https://muse.ai), Meta's personal AI agent, so it works the way I like — especially for software repositories. Friends are welcome to follow it, adapt it, or steal the parts that fit.
 
-This is not official documentation. It is one person's working setup, written down after the first days of use, in the hope it saves you some trial and error.
+This is not official documentation. It is one person's working setup, written down and kept updated as the setup evolves, in the hope it saves you some trial and error.
 
 ## The ideas in one page
 
@@ -13,7 +13,8 @@ This is not official documentation. It is one person's working setup, written do
 5. **Preferences are stated once, remembered, and applied.** Language, script, voice, approval rules — tell Muse explicitly and ask it to remember. See [docs/05-language-and-voice.md](docs/05-language-and-voice.md).
 6. **Personal life gets a personal area, not a repo.** Same separation principle, lighter machinery: scoped domain folders in Muse's workspace, pointers only in global memory. A git repo would add privacy surface and capture friction without the benefits it brings to code. See [docs/07-personal-area.md](docs/07-personal-area.md).
 7. **Spaces are where work lives.** Chat instructs; Spaces persist. A dashboard Space over the personal area (or over repo results) answers "what needs me?" at a glance, starting empty and honest. See [docs/08-spaces-and-dashboards.md](docs/08-spaces-and-dashboards.md).
-8. **Approval before outward actions.** Muse asks before committing/pushing, messaging people, spending money, or deleting things — unless you explicitly asked in that request. See [docs/06-working-agreements.md](docs/06-working-agreements.md).
+8. **Every repo gets the same dashboard.** A launcher/results Space per repo — searchable skills, live progressive results with readable files, whole-repo tree with local-change badges, refresh/pull button — built from one reusable pattern skill so each new repo is consistent. Event-driven start, local-first reading (unpushed files included), progressive delivery of actual files, not headlines. See [docs/09-repo-dashboard.md](docs/09-repo-dashboard.md).
+9. **Approval before outward actions.** Muse asks before committing/pushing, messaging people, spending money, or deleting things — unless you explicitly asked in that request, or set it in the request itself (a dashboard launcher entry is an instruction; push can default to Yes per run). Divergence still stops a push for your decision. See [docs/06-working-agreements.md](docs/06-working-agreements.md).
 
 ## How to use this guide
 
@@ -27,6 +28,8 @@ You do not need to copy files by hand. The fastest route is to show Muse this re
 4. **Add a deploy key** for that repo so Muse can clone/pull/push — two minutes, one tick-box people miss. ([step by step](docs/04-git-access.md#step-by-step-add-a-deploy-key-for-an-existing-repo))
 5. **Pilot before scaling:** run one small step of a workflow, review the attached files, then authorise the rest. ([docs/06](docs/06-working-agreements.md))
 6. **New repo?** Muse cannot create it for you — create the empty repo yourself, Muse pushes the content. ([step by step](docs/04-git-access.md#step-by-step-new-repo-claude-pushes-the-content))
+7. **Build the repo dashboard** from the reusable pattern: launcher, live results, repo tree, local file reader, refresh/pull. Test with one real run you need. ([docs/09](docs/09-repo-dashboard.md))
+8. **Personal area + dashboard** for life management, deliberately not a repo. ([docs/07](docs/07-personal-area.md), [docs/08](docs/08-spaces-and-dashboards.md))
 
 Copy-paste prompts for every step are in [examples/prompts.md](examples/prompts.md).
 
